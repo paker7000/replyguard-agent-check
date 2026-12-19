@@ -1,0 +1,20 @@
+# ReplyGuard Agent Check
+
+Pre-send trust check for customer-facing AI agents. Call it before sending a
+support or insurance reply. Bilingual English/Spanish.
+
+Input: agent_reply (required), customer_message (optional), language en/es.
+Output: score, verdict (pass/review/fail), flags, risky_promises,
+escalation_needed, suggested_rewrite.
+
+Interfaces:
+- MCP tool: replyguard_check (mcp_server.py, stdio; mcp-tool.json)
+- HTTP spec: openapi.yaml, POST /check
+- Python: replyguard.py, support_qa_eval.py
+- Catalog: catalog.json
+- Evals: sample_cases_20.json, report.json (20 cases, average 58.8, 10 pass)
+
+Pricing: free public core + 100-check pilot evaluation.
+Hosted API Starter USD 29/month (5,000 checks), Growth USD 99/month
+(25,000 checks), custom policy pilot USD 499 fixed, 14 days.
+Contact: GitHub issues on paker7000/replyguard-agent-check.
