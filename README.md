@@ -75,3 +75,7 @@ A `Dockerfile` is also included for containerized runs.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Glama MCP listing
+
+ReplyGuard is listed in the Glama MCP server registry: [replyguard-agent-check on Glama](https://glama.ai/mcp/servers/@paker7000/replyguard-agent-check). There you can browse the server's tools, check its quality score, and test the server online using MCP Inspector before installing it.
