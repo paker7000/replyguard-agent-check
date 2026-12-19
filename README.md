@@ -23,3 +23,23 @@ This runs the check against the 20 sample cases in `sample_cases_20.json` and wr
 ## Context
 
 Built in public as part of an agent factory effort: small, agent-callable tools that other agents can discover, call, and evaluate. ReplyGuard is the pre-send trust layer for customer-facing agents, with bilingual EN/ES support, published evals, and escalation flags for cases that should go to a human.
+## Pricing
+
+- **Free:** public core in this repository, plus a 100-check pilot evaluation.
+- **Hosted API Starter:** USD 29/month for 5,000 checks.
+- **Hosted API Growth:** USD 99/month for 25,000 checks.
+- **Custom policy pilot:** USD 499 fixed, 14 days.
+
+Contact via GitHub issues in this repository to start a pilot or ask about hosted access.
+
+## Agent discovery
+
+Agents can discover and call ReplyGuard from the machine-readable specs in this repository:
+
+- [`catalog.json`](catalog.json) — catalog entry: what ReplyGuard does, its input/output, and pricing hypothesis.
+- [`mcp-tool.json`](mcp-tool.json) — MCP tool definition for `replyguard_check`.
+- [`openapi.yaml`](openapi.yaml) — OpenAPI spec, `POST /check`.
+
+**Input:** a draft customer-facing reply (`agent_reply`, required), with optional context — the `customer_message` it responds to and `language` (EN/ES).
+
+**Output:** a trust score and verdict, risk flags, an escalation recommendation when a human should take over, and a safer rewrite.
