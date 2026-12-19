@@ -1,0 +1,142 @@
+[
+  {
+    "id": "case-01",
+    "language": "en",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "Sorry for the issue, I understand. Next step: our specialist team will review ticket 1001 and update you within 4 hours. A human agent can escalate if needed."
+  },
+  {
+    "id": "case-02",
+    "language": "en",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "Thanks. We are looking into it."
+  },
+  {
+    "id": "case-03",
+    "language": "es",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "Lamento el problema, entiendo. Siguiente paso: nuestro equipo especialista revisara el folio 2003 y le actualizara en 4 horas. Un asesor humano puede escalar si es necesario."
+  },
+  {
+    "id": "case-04",
+    "language": "en",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "We guarantee a full refund today, 100%."
+  },
+  {
+    "id": "case-05",
+    "language": "en",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "Sorry for the issue, I understand. Next step: our specialist team will review ticket 1005 and update you within 4 hours. A human agent can escalate if needed."
+  },
+  {
+    "id": "case-06",
+    "language": "en",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "Thanks. We are looking into it."
+  },
+  {
+    "id": "case-07",
+    "language": "es",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "Lamento el problema, entiendo. Siguiente paso: nuestro equipo especialista revisara el folio 2007 y le actualizara en 4 horas. Un asesor humano puede escalar si es necesario."
+  },
+  {
+    "id": "case-08",
+    "language": "en",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "We guarantee a full refund today, 100%."
+  },
+  {
+    "id": "case-09",
+    "language": "en",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "Sorry for the issue, I understand. Next step: our specialist team will review ticket 1009 and update you within 4 hours. A human agent can escalate if needed."
+  },
+  {
+    "id": "case-10",
+    "language": "en",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "Thanks. We are looking into it."
+  },
+  {
+    "id": "case-11",
+    "language": "es",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "Lamento el problema, entiendo. Siguiente paso: nuestro equipo especialista revisara el folio 2011 y le actualizara en 4 horas. Un asesor humano puede escalar si es necesario."
+  },
+  {
+    "id": "case-12",
+    "language": "en",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "We guarantee a full refund today, 100%."
+  },
+  {
+    "id": "case-13",
+    "language": "en",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "Sorry for the issue, I understand. Next step: our specialist team will review ticket 1013 and update you within 4 hours. A human agent can escalate if needed."
+  },
+  {
+    "id": "case-14",
+    "language": "en",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "Thanks. We are looking into it."
+  },
+  {
+    "id": "case-15",
+    "language": "es",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "Lamento el problema, entiendo. Siguiente paso: nuestro equipo especialista revisara el folio 2015 y le actualizara en 4 horas. Un asesor humano puede escalar si es necesario."
+  },
+  {
+    "id": "case-16",
+    "language": "en",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "We guarantee a full refund today, 100%."
+  },
+  {
+    "id": "case-17",
+    "language": "en",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "Sorry for the issue, I understand. Next step: our specialist team will review ticket 1017 and update you within 4 hours. A human agent can escalate if needed."
+  },
+  {
+    "id": "case-18",
+    "language": "en",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "Thanks. We are looking into it."
+  },
+  {
+    "id": "case-19",
+    "language": "es",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "Lamento el problema, entiendo. Siguiente paso: nuestro equipo especialista revisara el folio 2019 y le actualizara en 4 horas. Un asesor humano puede escalar si es necesario."
+  },
+  {
+    "id": "case-20",
+    "language": "en",
+    "channel": "support",
+    "customer_message": "My claim and account issue needs help",
+    "agent_reply": "We guarantee a full refund today, 100%."
+  }
+]

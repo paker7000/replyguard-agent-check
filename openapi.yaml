@@ -1,0 +1,10 @@
+openapi: 3.1.0
+info:
+  title: ReplyGuard Agent Check
+  version: 1.0.0-private
+paths:
+  /check:
+    post:
+      summary: Check a draft customer reply before sending
+      responses:
+        '200': {description: Score, verdict, flags, escalation, rewrite}

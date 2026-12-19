@@ -1,0 +1,28 @@
+{
+  "factory": "agent-staffed-software-factory",
+  "products": [
+    {
+      "id": "replyguard-agent-check",
+      "version": "1.0.0-private",
+      "status": "private-prototype",
+      "buyer": [
+        "agents",
+        "support-owners",
+        "insurance-operations"
+      ],
+      "interfaces": [
+        "python",
+        "http-api-spec",
+        "mcp-tool-spec"
+      ],
+      "input": "draft reply plus context",
+      "output": "score verdict flags escalation rewrite",
+      "pricing_hypothesis": "free 100 checks, paid per 1000, pilot custom policy"
+    }
+  ],
+  "guardrails": [
+    "no autonomous sending",
+    "no autonomous spending",
+    "human approval for client commitments"
+  ]
+}

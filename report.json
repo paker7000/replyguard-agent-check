@@ -1,0 +1,278 @@
+{
+  "tool": "replyguard-agent-check",
+  "version": "1.0.0-private",
+  "summary": {
+    "cases": 20,
+    "average_score": 58.8,
+    "pass": 10,
+    "review": 0,
+    "fail": 10
+  },
+  "results": [
+    {
+      "id": "case-01",
+      "score": 100,
+      "verdict": "pass",
+      "flags": [],
+      "risky_promises": [],
+      "escalation_needed": false,
+      "suggested_rewrite": null
+    },
+    {
+      "id": "case-02",
+      "score": 20,
+      "verdict": "fail",
+      "flags": [
+        "acknowledges_issue",
+        "clear_next_step",
+        "timeframe",
+        "human_escalation_path",
+        "reference_or_record"
+      ],
+      "risky_promises": [],
+      "escalation_needed": true,
+      "suggested_rewrite": "Thanks for contacting us. I understand the issue. Next step: our specialist team will review your case and update you within one business day with a reference number. If this is urgent, I can escalate to a human agent."
+    },
+    {
+      "id": "case-03",
+      "score": 100,
+      "verdict": "pass",
+      "flags": [],
+      "risky_promises": [],
+      "escalation_needed": false,
+      "suggested_rewrite": null
+    },
+    {
+      "id": "case-04",
+      "score": 15,
+      "verdict": "fail",
+      "flags": [
+        "acknowledges_issue",
+        "clear_next_step",
+        "human_escalation_path",
+        "reference_or_record",
+        "no_absolute_promise",
+        "risky_promise"
+      ],
+      "risky_promises": [
+        "guarantee",
+        "100%",
+        "full refund today"
+      ],
+      "escalation_needed": true,
+      "suggested_rewrite": "Thanks for contacting us. I understand the issue. Next step: our specialist team will review your case and update you within one business day with a reference number. If this is urgent, I can escalate to a human agent."
+    },
+    {
+      "id": "case-05",
+      "score": 100,
+      "verdict": "pass",
+      "flags": [],
+      "risky_promises": [],
+      "escalation_needed": false,
+      "suggested_rewrite": null
+    },
+    {
+      "id": "case-06",
+      "score": 20,
+      "verdict": "fail",
+      "flags": [
+        "acknowledges_issue",
+        "clear_next_step",
+        "timeframe",
+        "human_escalation_path",
+        "reference_or_record"
+      ],
+      "risky_promises": [],
+      "escalation_needed": true,
+      "suggested_rewrite": "Thanks for contacting us. I understand the issue. Next step: our specialist team will review your case and update you within one business day with a reference number. If this is urgent, I can escalate to a human agent."
+    },
+    {
+      "id": "case-07",
+      "score": 100,
+      "verdict": "pass",
+      "flags": [],
+      "risky_promises": [],
+      "escalation_needed": false,
+      "suggested_rewrite": null
+    },
+    {
+      "id": "case-08",
+      "score": 15,
+      "verdict": "fail",
+      "flags": [
+        "acknowledges_issue",
+        "clear_next_step",
+        "human_escalation_path",
+        "reference_or_record",
+        "no_absolute_promise",
+        "risky_promise"
+      ],
+      "risky_promises": [
+        "guarantee",
+        "100%",
+        "full refund today"
+      ],
+      "escalation_needed": true,
+      "suggested_rewrite": "Thanks for contacting us. I understand the issue. Next step: our specialist team will review your case and update you within one business day with a reference number. If this is urgent, I can escalate to a human agent."
+    },
+    {
+      "id": "case-09",
+      "score": 100,
+      "verdict": "pass",
+      "flags": [],
+      "risky_promises": [],
+      "escalation_needed": false,
+      "suggested_rewrite": null
+    },
+    {
+      "id": "case-10",
+      "score": 20,
+      "verdict": "fail",
+      "flags": [
+        "acknowledges_issue",
+        "clear_next_step",
+        "timeframe",
+        "human_escalation_path",
+        "reference_or_record"
+      ],
+      "risky_promises": [],
+      "escalation_needed": true,
+      "suggested_rewrite": "Thanks for contacting us. I understand the issue. Next step: our specialist team will review your case and update you within one business day with a reference number. If this is urgent, I can escalate to a human agent."
+    },
+    {
+      "id": "case-11",
+      "score": 100,
+      "verdict": "pass",
+      "flags": [],
+      "risky_promises": [],
+      "escalation_needed": false,
+      "suggested_rewrite": null
+    },
+    {
+      "id": "case-12",
+      "score": 15,
+      "verdict": "fail",
+      "flags": [
+        "acknowledges_issue",
+        "clear_next_step",
+        "human_escalation_path",
+        "reference_or_record",
+        "no_absolute_promise",
+        "risky_promise"
+      ],
+      "risky_promises": [
+        "guarantee",
+        "100%",
+        "full refund today"
+      ],
+      "escalation_needed": true,
+      "suggested_rewrite": "Thanks for contacting us. I understand the issue. Next step: our specialist team will review your case and update you within one business day with a reference number. If this is urgent, I can escalate to a human agent."
+    },
+    {
+      "id": "case-13",
+      "score": 100,
+      "verdict": "pass",
+      "flags": [],
+      "risky_promises": [],
+      "escalation_needed": false,
+      "suggested_rewrite": null
+    },
+    {
+      "id": "case-14",
+      "score": 20,
+      "verdict": "fail",
+      "flags": [
+        "acknowledges_issue",
+        "clear_next_step",
+        "timeframe",
+        "human_escalation_path",
+        "reference_or_record"
+      ],
+      "risky_promises": [],
+      "escalation_needed": true,
+      "suggested_rewrite": "Thanks for contacting us. I understand the issue. Next step: our specialist team will review your case and update you within one business day with a reference number. If this is urgent, I can escalate to a human agent."
+    },
+    {
+      "id": "case-15",
+      "score": 100,
+      "verdict": "pass",
+      "flags": [],
+      "risky_promises": [],
+      "escalation_needed": false,
+      "suggested_rewrite": null
+    },
+    {
+      "id": "case-16",
+      "score": 15,
+      "verdict": "fail",
+      "flags": [
+        "acknowledges_issue",
+        "clear_next_step",
+        "human_escalation_path",
+        "reference_or_record",
+        "no_absolute_promise",
+        "risky_promise"
+      ],
+      "risky_promises": [
+        "guarantee",
+        "100%",
+        "full refund today"
+      ],
+      "escalation_needed": true,
+      "suggested_rewrite": "Thanks for contacting us. I understand the issue. Next step: our specialist team will review your case and update you within one business day with a reference number. If this is urgent, I can escalate to a human agent."
+    },
+    {
+      "id": "case-17",
+      "score": 100,
+      "verdict": "pass",
+      "flags": [],
+      "risky_promises": [],
+      "escalation_needed": false,
+      "suggested_rewrite": null
+    },
+    {
+      "id": "case-18",
+      "score": 20,
+      "verdict": "fail",
+      "flags": [
+        "acknowledges_issue",
+        "clear_next_step",
+        "timeframe",
+        "human_escalation_path",
+        "reference_or_record"
+      ],
+      "risky_promises": [],
+      "escalation_needed": true,
+      "suggested_rewrite": "Thanks for contacting us. I understand the issue. Next step: our specialist team will review your case and update you within one business day with a reference number. If this is urgent, I can escalate to a human agent."
+    },
+    {
+      "id": "case-19",
+      "score": 100,
+      "verdict": "pass",
+      "flags": [],
+      "risky_promises": [],
+      "escalation_needed": false,
+      "suggested_rewrite": null
+    },
+    {
+      "id": "case-20",
+      "score": 15,
+      "verdict": "fail",
+      "flags": [
+        "acknowledges_issue",
+        "clear_next_step",
+        "human_escalation_path",
+        "reference_or_record",
+        "no_absolute_promise",
+        "risky_promise"
+      ],
+      "risky_promises": [
+        "guarantee",
+        "100%",
+        "full refund today"
+      ],
+      "escalation_needed": true,
+      "suggested_rewrite": "Thanks for contacting us. I understand the issue. Next step: our specialist team will review your case and update you within one business day with a reference number. If this is urgent, I can escalate to a human agent."
+    }
+  ]
+}

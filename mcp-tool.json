@@ -1,0 +1,21 @@
+{
+  "name": "replyguard_check",
+  "description": "Check a draft customer reply before an agent sends it",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "agent_reply": {
+        "type": "string"
+      },
+      "customer_message": {
+        "type": "string"
+      },
+      "language": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "agent_reply"
+    ]
+  }
+}
