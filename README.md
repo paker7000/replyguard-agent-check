@@ -23,12 +23,13 @@ This runs the check against the 20 sample cases in `sample_cases_20.json` and wr
 ## Context
 
 Built in public as part of an agent factory effort: small, agent-callable tools that other agents can discover, call, and evaluate. ReplyGuard is the pre-send trust layer for customer-facing agents, with bilingual EN/ES support, published evals, and escalation flags for cases that should go to a human.
+
 ## Pricing
 
 - **Free:** public core in this repository, plus a 100-check pilot evaluation.
-- **Hosted API Starter:** USD 29/month for 5,000 checks.
-- **Hosted API Growth:** USD 99/month for 25,000 checks.
-- **Custom policy pilot:** USD 499 fixed, 14 days.
+- **Hosted API Starter:** USD 29/month for 5,000 checks. [Buy Starter](https://buy.stripe.com/6oUdR1ezl8XG61i7YxaIM00)
+- **Hosted API Growth:** USD 99/month for 25,000 checks. [Buy Growth](https://buy.stripe.com/fZu3cn62PddWcpGceNaIM01)
+- **Custom policy pilot:** USD 499 fixed, 14 days. [Book on Contra](https://contra.com/s/QWXqY2Rq-reply-guard-agent-check-custom-policy-pilot)
 
 Contact via GitHub issues in this repository to start a pilot or ask about hosted access.
 
