@@ -44,3 +44,34 @@ Agents can discover and call ReplyGuard from the machine-readable specs in this 
 **Input:** a draft customer-facing reply (`agent_reply`, required), with optional context — the `customer_message` it responds to and `language` (EN/ES).
 
 **Output:** a trust score and verdict, risk flags, an escalation recommendation when a human should take over, and a safer rewrite.
+
+## MCP server
+
+ReplyGuard is available as a local Model Context Protocol (MCP) server over stdio (Python standard library only, no dependencies):
+
+```bash
+git clone https://github.com/paker7000/replyguard-agent-check.git
+cd replyguard-agent-check
+python3 mcp_server.py
+```
+
+It exposes one tool, `replyguard_check`, which takes a draft `agent_reply` (required) with optional `customer_message` and `language` (`en`/`es`), and returns a trust score, verdict, risk flags, and an escalation recommendation. Tested locally over stdio.
+
+Example MCP client configuration:
+
+```json
+{
+  "mcpServers": {
+    "replyguard": {
+      "command": "python3",
+      "args": ["/path/to/replyguard-agent-check/mcp_server.py"]
+    }
+  }
+}
+```
+
+A `Dockerfile` is also included for containerized runs.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
